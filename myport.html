@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Portfolio</title>
+        <style>
+            .container{width: 100%;margin: auto;background-color: lightcyan;padding: 10px;position: fixed;z-index: 1000;}
+            h1{text-align: center;}
+            nav ul{display: flex;justify-content: space-evenly;list-style: none;margin-top: 10px;font-weight: bold;font-size: 20px;}
+            ul {  list-style-type: none;margin: 0;padding: 0;overflow: hidden;background-color: #d9d3d3;}
+          li {float: left;}
+          li a {display: block;color: black;text-align: center;padding: 14px 16px;text-decoration: none;}
+          li a:hover {background-color: #f8e0e0;}
+          .active {background-color: #04AA6D;}
+
+          
+          .basic{display: grid; grid-template-areas: "basic-header basic-header" "basic-menu basic-content" ;
+                    grid-template-columns: 1fr 3fr;gap: 5px;}
+            .basic > div{padding: 10px;border: 1px solid black;border-collapse: collapse;}
+            .basic >.basic-header{text-align: center;grid-area: basic-header;background: linear-gradient(to right, #8f8af0, #3b82f6);color: white;margin-bottom: 20px;}
+            .basic > div.basic-menu{grid-area: basic-menu;}
+            .basic > .basic-content{grid-area: basic-content;font-size: 20px;background-color: rgb(249, 244, 245);text-align: justify;}
+            button {padding: 10px;text-align: center;font-size: 1em;align-items: center;margin-left: 150px;}
+            button a{text-decoration: none;}
+            .basic > .basic-content p{text-indent: 70px;}
+
+            
+           
+        </style>
+    </head>
+    <body>
+        <div class="container">
+      <h1>Aswini K</h1>
+      <nav>
+        <ul>
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div><br>
+        <div class="basic">
+            <div class="basic-header">
+                <h2>About Me</h2>
+            </div>
+            <div class="basic-menu"> <img src="/DSC_0018 copy.jpg"> </div>
+        
+        <div class="basic-content">
+          <h1>Aswini K</h1>
+            <p>I am highly adaptable. I have completed a Bachelors in Electronics and Communication Engineering from Surya Engineering College (Affiliated with Anna University, Chennai), currently seeking a challenging In-House Salesforce Administrator role enabled business or leading Financial Services provider. I am committed to personally investing in ongoing learning and development within this space.</p>
+          <h4>Contact Me: </h4>
+          <button type="button"><a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit" target="_blank">Linked in</a></button>
+          <button type="button"><a href="https://github.com/dashboard" target="_blank">GitHub</a></button>
+
+          </div>
+  
+    </body>
+</html>
+
